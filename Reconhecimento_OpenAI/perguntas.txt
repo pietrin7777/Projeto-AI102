@@ -1,0 +1,12 @@
+1. Como funciona a lógica de falar no código de reconhecimento de fala?
+    - Qual a variável que contém o texto que foi ouvido pela IA?
+2. Como funciona a lógica de mandar um texto para o ChatGPT no código?
+    - Qual a variável que contém o texto que a IA vai ler?
+
+
+1 - Variável com o texto ouvido: texto_ouvido
+    -Função: converte fala → texto usando algo como r.recognize_google(audio).
+
+2 - Variável com o texto que a IA vai ler: texto_para_ia
+    -Função: envia o texto via client.chat.completions.create()
+
